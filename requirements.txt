@@ -1,0 +1,11 @@
+# fastapi and server
+fastapi==0.115.5
+uvicorn==0.38.0
+httpx==0.27.2
+
+
+# NLP / similarity
+scikit-learn==1.5.2
+rapidfuzz==3.9.7
+python-dateutil==2.9.0.post0
+dateparser==1.2.2
